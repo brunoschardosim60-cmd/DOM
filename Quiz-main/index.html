@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Quiz DOM</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Quiz DOM</h2>
+
+  <p>O que o DOM representa?</p>
+
+  <button id="p1">Um banco de dados do navegador</button>
+  <button id="p2">Uma árvore de objetos do documento HTML</button>
+  <button id="p3">Uma linguagem de programação</button>
+  <button id="p4">Um tipo de CSS</button>
+
+  <p id="resultado"></p>
+</div>
+
+<script>
+const p1 = document.querySelector("#p1");
+const p2 = document.querySelector("#p2");
+const p3 = document.querySelector("#p3");
+const p4 = document.querySelector("#p4");
+const resultado = document.querySelector("#resultado");
+
+p1.addEventListener("click", () => {
+  p1.classList.add("errada");
+  p2.classList.add("certa");
+  resultado.textContent = "Você errou! A resposta correta é a segunda opção.";
+});
+
+p2.addEventListener("click", () => {
+  p2.classList.add("certa");
+  resultado.textContent = "Você acertou!";
+});
+
+p3.addEventListener("click", () => {
+  p3.classList.add("errada");
+  p2.classList.add("certa");
+  resultado.textContent = "Você errou! A resposta correta é a segunda opção.";
+});
+
+p4.addEventListener("click", () => {
+  p4.classList.add("errada");
+  p2.classList.add("certa");
+  resultado.textContent = "Você errou! A resposta correta é a segunda opção.";
+});
+</script>
+
+</body>
+</html>
